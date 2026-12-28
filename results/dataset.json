@@ -1,0 +1,8984 @@
+[
+ {
+  "id": "low-retrieval-00",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "citations"
+    },
+    {
+     "id": "v1",
+     "label": "feedback"
+    },
+    {
+     "id": "v2",
+     "label": "prompt"
+    },
+    {
+     "id": "v3",
+     "label": "retrieval"
+    },
+    {
+     "id": "v4",
+     "label": "response"
+    },
+    {
+     "id": "v5",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v8",
+     "label": "user"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "source",
+   "v1": "feedback",
+   "v2": "question",
+   "v3": "retrieve",
+   "v4": "answer",
+   "v5": "knowledge",
+   "v6": "model",
+   "v7": "assistant",
+   "v8": "user"
+  }
+ },
+ {
+  "id": "low-retrieval-01",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "language model"
+    },
+    {
+     "id": "v2",
+     "label": "citations"
+    },
+    {
+     "id": "v3",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v4",
+     "label": "retrieval"
+    },
+    {
+     "id": "v5",
+     "label": "response"
+    },
+    {
+     "id": "v6",
+     "label": "user"
+    },
+    {
+     "id": "v7",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v8",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "model",
+   "v2": "source",
+   "v3": "assistant",
+   "v4": "retrieve",
+   "v5": "answer",
+   "v6": "user",
+   "v7": "knowledge",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "low-retrieval-02",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "correction signal"
+    },
+    {
+     "id": "v1",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v2",
+     "label": "response"
+    },
+    {
+     "id": "v3",
+     "label": "language model"
+    },
+    {
+     "id": "v4",
+     "label": "retrieval"
+    },
+    {
+     "id": "v5",
+     "label": "citations"
+    },
+    {
+     "id": "v6",
+     "label": "user"
+    },
+    {
+     "id": "v7",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v8",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "assistant",
+   "v2": "answer",
+   "v3": "model",
+   "v4": "retrieve",
+   "v5": "source",
+   "v6": "user",
+   "v7": "knowledge",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "low-retrieval-03",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "citations"
+    },
+    {
+     "id": "v1",
+     "label": "prompt"
+    },
+    {
+     "id": "v2",
+     "label": "feedback"
+    },
+    {
+     "id": "v3",
+     "label": "reply"
+    },
+    {
+     "id": "v4",
+     "label": "retrieval"
+    },
+    {
+     "id": "v5",
+     "label": "user"
+    },
+    {
+     "id": "v6",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v7",
+     "label": "language model"
+    },
+    {
+     "id": "v8",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v8"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "source",
+   "v1": "question",
+   "v2": "feedback",
+   "v3": "answer",
+   "v4": "retrieve",
+   "v5": "user",
+   "v6": "knowledge",
+   "v7": "model",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "low-retrieval-04",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "retrieval"
+    },
+    {
+     "id": "v2",
+     "label": "response"
+    },
+    {
+     "id": "v3",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v4",
+     "label": "user"
+    },
+    {
+     "id": "v5",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "source references"
+    },
+    {
+     "id": "v8",
+     "label": "feedback"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "retrieve",
+   "v2": "answer",
+   "v3": "knowledge",
+   "v4": "user",
+   "v5": "assistant",
+   "v6": "model",
+   "v7": "source",
+   "v8": "feedback"
+  }
+ },
+ {
+  "id": "low-retrieval-05",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user"
+    },
+    {
+     "id": "v1",
+     "label": "response"
+    },
+    {
+     "id": "v2",
+     "label": "supporting evidence"
+    },
+    {
+     "id": "v3",
+     "label": "language model"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "document store"
+    },
+    {
+     "id": "v6",
+     "label": "feedback"
+    },
+    {
+     "id": "v7",
+     "label": "retrieval"
+    },
+    {
+     "id": "v8",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "answer",
+   "v2": "source",
+   "v3": "model",
+   "v4": "question",
+   "v5": "knowledge",
+   "v6": "feedback",
+   "v7": "retrieve",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "low-retrieval-06",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v2",
+     "label": "citations"
+    },
+    {
+     "id": "v3",
+     "label": "prompt"
+    },
+    {
+     "id": "v4",
+     "label": "feedback"
+    },
+    {
+     "id": "v5",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v6",
+     "label": "end user"
+    },
+    {
+     "id": "v7",
+     "label": "language model"
+    },
+    {
+     "id": "v8",
+     "label": "retrieval"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "assistant",
+   "v2": "source",
+   "v3": "question",
+   "v4": "feedback",
+   "v5": "knowledge",
+   "v6": "user",
+   "v7": "model",
+   "v8": "retrieve"
+  }
+ },
+ {
+  "id": "low-retrieval-07",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "user"
+    },
+    {
+     "id": "v2",
+     "label": "LLM"
+    },
+    {
+     "id": "v3",
+     "label": "retrieval"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "source references"
+    },
+    {
+     "id": "v6",
+     "label": "feedback"
+    },
+    {
+     "id": "v7",
+     "label": "reference collection"
+    },
+    {
+     "id": "v8",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v8"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "user",
+   "v2": "model",
+   "v3": "retrieve",
+   "v4": "assistant",
+   "v5": "source",
+   "v6": "feedback",
+   "v7": "knowledge",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "low-retrieval-08",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "trained model"
+    },
+    {
+     "id": "v1",
+     "label": "response"
+    },
+    {
+     "id": "v2",
+     "label": "information lookup"
+    },
+    {
+     "id": "v3",
+     "label": "user"
+    },
+    {
+     "id": "v4",
+     "label": "feedback"
+    },
+    {
+     "id": "v5",
+     "label": "citations"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    },
+    {
+     "id": "v8",
+     "label": "knowledge base"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "answer",
+   "v2": "retrieve",
+   "v3": "user",
+   "v4": "feedback",
+   "v5": "source",
+   "v6": "assistant",
+   "v7": "question",
+   "v8": "knowledge"
+  }
+ },
+ {
+  "id": "low-retrieval-09",
+  "family": "retrieval",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "language model"
+    },
+    {
+     "id": "v1",
+     "label": "citations"
+    },
+    {
+     "id": "v2",
+     "label": "response"
+    },
+    {
+     "id": "v3",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "user"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    },
+    {
+     "id": "v8",
+     "label": "document search"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "source",
+   "v2": "answer",
+   "v3": "knowledge",
+   "v4": "question",
+   "v5": "user",
+   "v6": "assistant",
+   "v7": "feedback",
+   "v8": "retrieve"
+  }
+ },
+ {
+  "id": "low-generative-00",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v1",
+     "label": "language model"
+    },
+    {
+     "id": "v2",
+     "label": "error"
+    },
+    {
+     "id": "v3",
+     "label": "response"
+    },
+    {
+     "id": "v4",
+     "label": "example data"
+    },
+    {
+     "id": "v5",
+     "label": "prompt"
+    },
+    {
+     "id": "v6",
+     "label": "human operator"
+    },
+    {
+     "id": "v7",
+     "label": "correction signal"
+    },
+    {
+     "id": "v8",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v8"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "memory",
+   "v1": "model",
+   "v2": "error",
+   "v3": "answer",
+   "v4": "data",
+   "v5": "question",
+   "v6": "user",
+   "v7": "feedback",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "low-generative-01",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "language model"
+    },
+    {
+     "id": "v1",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v2",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v3",
+     "label": "user"
+    },
+    {
+     "id": "v4",
+     "label": "response"
+    },
+    {
+     "id": "v5",
+     "label": "prompt"
+    },
+    {
+     "id": "v6",
+     "label": "error"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    },
+    {
+     "id": "v8",
+     "label": "training data"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "memory",
+   "v2": "assistant",
+   "v3": "user",
+   "v4": "answer",
+   "v5": "question",
+   "v6": "error",
+   "v7": "feedback",
+   "v8": "data"
+  }
+ },
+ {
+  "id": "low-generative-02",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "training data"
+    },
+    {
+     "id": "v1",
+     "label": "feedback"
+    },
+    {
+     "id": "v2",
+     "label": "user"
+    },
+    {
+     "id": "v3",
+     "label": "response"
+    },
+    {
+     "id": "v4",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v5",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v6",
+     "label": "incorrect result"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    },
+    {
+     "id": "v8",
+     "label": "language model"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "data",
+   "v1": "feedback",
+   "v2": "user",
+   "v3": "answer",
+   "v4": "memory",
+   "v5": "assistant",
+   "v6": "error",
+   "v7": "question",
+   "v8": "model"
+  }
+ },
+ {
+  "id": "low-generative-03",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "language model"
+    },
+    {
+     "id": "v1",
+     "label": "user"
+    },
+    {
+     "id": "v2",
+     "label": "incorrect result"
+    },
+    {
+     "id": "v3",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v4",
+     "label": "training data"
+    },
+    {
+     "id": "v5",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v6",
+     "label": "response"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    },
+    {
+     "id": "v8",
+     "label": "feedback"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v8"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "user",
+   "v2": "error",
+   "v3": "assistant",
+   "v4": "data",
+   "v5": "memory",
+   "v6": "answer",
+   "v7": "question",
+   "v8": "feedback"
+  }
+ },
+ {
+  "id": "low-generative-04",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "language model"
+    },
+    {
+     "id": "v2",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v3",
+     "label": "response"
+    },
+    {
+     "id": "v4",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v5",
+     "label": "user"
+    },
+    {
+     "id": "v6",
+     "label": "training data"
+    },
+    {
+     "id": "v7",
+     "label": "error"
+    },
+    {
+     "id": "v8",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "model",
+   "v2": "assistant",
+   "v3": "answer",
+   "v4": "memory",
+   "v5": "user",
+   "v6": "data",
+   "v7": "error",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "low-generative-05",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "training data"
+    },
+    {
+     "id": "v2",
+     "label": "user"
+    },
+    {
+     "id": "v3",
+     "label": "feedback"
+    },
+    {
+     "id": "v4",
+     "label": "generated answer"
+    },
+    {
+     "id": "v5",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v8",
+     "label": "error"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "data",
+   "v2": "user",
+   "v3": "feedback",
+   "v4": "answer",
+   "v5": "memory",
+   "v6": "model",
+   "v7": "assistant",
+   "v8": "error"
+  }
+ },
+ {
+  "id": "low-generative-06",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "previous context"
+    },
+    {
+     "id": "v1",
+     "label": "user"
+    },
+    {
+     "id": "v2",
+     "label": "query"
+    },
+    {
+     "id": "v3",
+     "label": "language model"
+    },
+    {
+     "id": "v4",
+     "label": "error"
+    },
+    {
+     "id": "v5",
+     "label": "feedback"
+    },
+    {
+     "id": "v6",
+     "label": "training data"
+    },
+    {
+     "id": "v7",
+     "label": "response"
+    },
+    {
+     "id": "v8",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v8"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v7"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "memory",
+   "v1": "user",
+   "v2": "question",
+   "v3": "model",
+   "v4": "error",
+   "v5": "feedback",
+   "v6": "data",
+   "v7": "answer",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "low-generative-07",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v2",
+     "label": "user"
+    },
+    {
+     "id": "v3",
+     "label": "feedback"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "training data"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v8",
+     "label": "error"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "assistant",
+   "v2": "user",
+   "v3": "feedback",
+   "v4": "question",
+   "v5": "data",
+   "v6": "model",
+   "v7": "memory",
+   "v8": "error"
+  }
+ },
+ {
+  "id": "low-generative-08",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "language model"
+    },
+    {
+     "id": "v2",
+     "label": "feedback"
+    },
+    {
+     "id": "v3",
+     "label": "user"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v6",
+     "label": "chatbot"
+    },
+    {
+     "id": "v7",
+     "label": "error"
+    },
+    {
+     "id": "v8",
+     "label": "training data"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "model",
+   "v2": "feedback",
+   "v3": "user",
+   "v4": "question",
+   "v5": "memory",
+   "v6": "assistant",
+   "v7": "error",
+   "v8": "data"
+  }
+ },
+ {
+  "id": "low-generative-09",
+  "family": "generative",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "language model"
+    },
+    {
+     "id": "v1",
+     "label": "conversation memory"
+    },
+    {
+     "id": "v2",
+     "label": "training data"
+    },
+    {
+     "id": "v3",
+     "label": "error"
+    },
+    {
+     "id": "v4",
+     "label": "user"
+    },
+    {
+     "id": "v5",
+     "label": "response"
+    },
+    {
+     "id": "v6",
+     "label": "prompt"
+    },
+    {
+     "id": "v7",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v8",
+     "label": "user rating"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    },
+    {
+     "source": "v8",
+     "target": "v7"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "memory",
+   "v2": "data",
+   "v3": "error",
+   "v4": "user",
+   "v5": "answer",
+   "v6": "question",
+   "v7": "assistant",
+   "v8": "feedback"
+  }
+ },
+ {
+  "id": "low-human_control-00",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "safety rules"
+    },
+    {
+     "id": "v1",
+     "label": "human review"
+    },
+    {
+     "id": "v2",
+     "label": "final choice"
+    },
+    {
+     "id": "v3",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "response"
+    },
+    {
+     "id": "v6",
+     "label": "user"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "rule",
+   "v1": "review",
+   "v2": "decision",
+   "v3": "assistant",
+   "v4": "question",
+   "v5": "answer",
+   "v6": "user",
+   "v7": "feedback"
+  }
+ },
+ {
+  "id": "low-human_control-01",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human review"
+    },
+    {
+     "id": "v1",
+     "label": "safety rules"
+    },
+    {
+     "id": "v2",
+     "label": "decision"
+    },
+    {
+     "id": "v3",
+     "label": "feedback"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "output"
+    },
+    {
+     "id": "v6",
+     "label": "user"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "review",
+   "v1": "rule",
+   "v2": "decision",
+   "v3": "feedback",
+   "v4": "assistant",
+   "v5": "answer",
+   "v6": "user",
+   "v7": "question"
+  }
+ },
+ {
+  "id": "low-human_control-02",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user"
+    },
+    {
+     "id": "v1",
+     "label": "safety rules"
+    },
+    {
+     "id": "v2",
+     "label": "human review"
+    },
+    {
+     "id": "v3",
+     "label": "feedback"
+    },
+    {
+     "id": "v4",
+     "label": "decision"
+    },
+    {
+     "id": "v5",
+     "label": "prompt"
+    },
+    {
+     "id": "v6",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v7",
+     "label": "response"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "rule",
+   "v2": "review",
+   "v3": "feedback",
+   "v4": "decision",
+   "v5": "question",
+   "v6": "assistant",
+   "v7": "answer"
+  }
+ },
+ {
+  "id": "low-human_control-03",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user"
+    },
+    {
+     "id": "v1",
+     "label": "safety rules"
+    },
+    {
+     "id": "v2",
+     "label": "response"
+    },
+    {
+     "id": "v3",
+     "label": "human review"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v6",
+     "label": "feedback"
+    },
+    {
+     "id": "v7",
+     "label": "decision"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "rule",
+   "v2": "answer",
+   "v3": "review",
+   "v4": "question",
+   "v5": "assistant",
+   "v6": "feedback",
+   "v7": "decision"
+  }
+ },
+ {
+  "id": "low-human_control-04",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "decision"
+    },
+    {
+     "id": "v2",
+     "label": "response"
+    },
+    {
+     "id": "v3",
+     "label": "user"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "human review"
+    },
+    {
+     "id": "v6",
+     "label": "feedback"
+    },
+    {
+     "id": "v7",
+     "label": "safety rules"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "decision",
+   "v2": "answer",
+   "v3": "user",
+   "v4": "assistant",
+   "v5": "review",
+   "v6": "feedback",
+   "v7": "rule"
+  }
+ },
+ {
+  "id": "low-human_control-05",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "reply"
+    },
+    {
+     "id": "v2",
+     "label": "prompt"
+    },
+    {
+     "id": "v3",
+     "label": "policy checks"
+    },
+    {
+     "id": "v4",
+     "label": "decision"
+    },
+    {
+     "id": "v5",
+     "label": "human review"
+    },
+    {
+     "id": "v6",
+     "label": "person using the system"
+    },
+    {
+     "id": "v7",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "answer",
+   "v2": "question",
+   "v3": "rule",
+   "v4": "decision",
+   "v5": "review",
+   "v6": "user",
+   "v7": "assistant"
+  }
+ },
+ {
+  "id": "low-human_control-06",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "decision"
+    },
+    {
+     "id": "v2",
+     "label": "safety rules"
+    },
+    {
+     "id": "v3",
+     "label": "response"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "user"
+    },
+    {
+     "id": "v6",
+     "label": "human review"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "decision",
+   "v2": "rule",
+   "v3": "answer",
+   "v4": "assistant",
+   "v5": "user",
+   "v6": "review",
+   "v7": "question"
+  }
+ },
+ {
+  "id": "low-human_control-07",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "user"
+    },
+    {
+     "id": "v2",
+     "label": "human review"
+    },
+    {
+     "id": "v3",
+     "label": "safety rules"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "decision"
+    },
+    {
+     "id": "v6",
+     "label": "prompt"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "user",
+   "v2": "review",
+   "v3": "rule",
+   "v4": "assistant",
+   "v5": "decision",
+   "v6": "question",
+   "v7": "feedback"
+  }
+ },
+ {
+  "id": "low-human_control-08",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v1",
+     "label": "decision"
+    },
+    {
+     "id": "v2",
+     "label": "prompt"
+    },
+    {
+     "id": "v3",
+     "label": "user"
+    },
+    {
+     "id": "v4",
+     "label": "feedback"
+    },
+    {
+     "id": "v5",
+     "label": "response"
+    },
+    {
+     "id": "v6",
+     "label": "safety rules"
+    },
+    {
+     "id": "v7",
+     "label": "human oversight"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "decision",
+   "v2": "question",
+   "v3": "user",
+   "v4": "feedback",
+   "v5": "answer",
+   "v6": "rule",
+   "v7": "review"
+  }
+ },
+ {
+  "id": "low-human_control-09",
+  "family": "human_control",
+  "noise": "low",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user rating"
+    },
+    {
+     "id": "v1",
+     "label": "decision"
+    },
+    {
+     "id": "v2",
+     "label": "manual verification"
+    },
+    {
+     "id": "v3",
+     "label": "prompt"
+    },
+    {
+     "id": "v4",
+     "label": "user"
+    },
+    {
+     "id": "v5",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v6",
+     "label": "response"
+    },
+    {
+     "id": "v7",
+     "label": "safety rules"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "decision",
+   "v2": "review",
+   "v3": "question",
+   "v4": "user",
+   "v5": "assistant",
+   "v6": "answer",
+   "v7": "rule"
+  }
+ },
+ {
+  "id": "medium-retrieval-00",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "query"
+    },
+    {
+     "id": "v1",
+     "label": "neural model"
+    },
+    {
+     "id": "v2",
+     "label": "feedback"
+    },
+    {
+     "id": "v3",
+     "label": "end user"
+    },
+    {
+     "id": "v4",
+     "label": "generated answer"
+    },
+    {
+     "id": "v5",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v6",
+     "label": "document search"
+    },
+    {
+     "id": "v7",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "model",
+   "v2": "feedback",
+   "v3": "user",
+   "v4": "answer",
+   "v5": "knowledge",
+   "v6": "retrieve",
+   "v7": "assistant"
+  }
+ },
+ {
+  "id": "medium-retrieval-01",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "search relevant sources"
+    },
+    {
+     "id": "v2",
+     "label": "user"
+    },
+    {
+     "id": "v3",
+     "label": "generated answer"
+    },
+    {
+     "id": "v4",
+     "label": "human feedback"
+    },
+    {
+     "id": "v5",
+     "label": "citations"
+    },
+    {
+     "id": "v6",
+     "label": "neural model"
+    },
+    {
+     "id": "v7",
+     "label": "AI system"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "retrieve",
+   "v2": "user",
+   "v3": "answer",
+   "v4": "feedback",
+   "v5": "source",
+   "v6": "model",
+   "v7": "assistant"
+  }
+ },
+ {
+  "id": "medium-retrieval-02",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "generated answer"
+    },
+    {
+     "id": "v1",
+     "label": "trained model"
+    },
+    {
+     "id": "v2",
+     "label": "prompt"
+    },
+    {
+     "id": "v3",
+     "label": "user rating"
+    },
+    {
+     "id": "v4",
+     "label": "citations"
+    },
+    {
+     "id": "v5",
+     "label": "chatbot"
+    },
+    {
+     "id": "v6",
+     "label": "user"
+    },
+    {
+     "id": "v7",
+     "label": "document search"
+    },
+    {
+     "id": "v8",
+     "label": "knowledge base"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v7"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "model",
+   "v2": "question",
+   "v3": "feedback",
+   "v4": "source",
+   "v5": "assistant",
+   "v6": "user",
+   "v7": "retrieve",
+   "v8": "knowledge"
+  }
+ },
+ {
+  "id": "medium-retrieval-03",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "citations"
+    },
+    {
+     "id": "v1",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v2",
+     "label": "user"
+    },
+    {
+     "id": "v3",
+     "label": "response"
+    },
+    {
+     "id": "v4",
+     "label": "feedback"
+    },
+    {
+     "id": "v5",
+     "label": "language model"
+    },
+    {
+     "id": "v6",
+     "label": "search relevant sources"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    },
+    {
+     "id": "v8",
+     "label": "chatbot"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v8",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "source",
+   "v1": "knowledge",
+   "v2": "user",
+   "v3": "answer",
+   "v4": "feedback",
+   "v5": "model",
+   "v6": "retrieve",
+   "v7": "question",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "medium-retrieval-04",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "input instruction"
+    },
+    {
+     "id": "v1",
+     "label": "indexed documents"
+    },
+    {
+     "id": "v2",
+     "label": "human feedback"
+    },
+    {
+     "id": "v3",
+     "label": "document links"
+    },
+    {
+     "id": "v4",
+     "label": "trained model"
+    },
+    {
+     "id": "v5",
+     "label": "search relevant sources"
+    },
+    {
+     "id": "v6",
+     "label": "user"
+    },
+    {
+     "id": "v7",
+     "label": "reply"
+    },
+    {
+     "id": "v8",
+     "label": "chatbot"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v8",
+     "target": "v7"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "knowledge",
+   "v2": "feedback",
+   "v3": "source",
+   "v4": "model",
+   "v5": "retrieve",
+   "v6": "user",
+   "v7": "answer",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "medium-retrieval-05",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "chatbot"
+    },
+    {
+     "id": "v2",
+     "label": "trained model"
+    },
+    {
+     "id": "v3",
+     "label": "end user"
+    },
+    {
+     "id": "v4",
+     "label": "correction signal"
+    },
+    {
+     "id": "v5",
+     "label": "citations"
+    },
+    {
+     "id": "v6",
+     "label": "document store"
+    },
+    {
+     "id": "v7",
+     "label": "reply"
+    },
+    {
+     "id": "v8",
+     "label": "document search"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "assistant",
+   "v2": "model",
+   "v3": "user",
+   "v4": "feedback",
+   "v5": "source",
+   "v6": "knowledge",
+   "v7": "answer",
+   "v8": "retrieve"
+  }
+ },
+ {
+  "id": "medium-retrieval-06",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "user"
+    },
+    {
+     "id": "v2",
+     "label": "citations"
+    },
+    {
+     "id": "v3",
+     "label": "language model"
+    },
+    {
+     "id": "v4",
+     "label": "indexed documents"
+    },
+    {
+     "id": "v5",
+     "label": "query"
+    },
+    {
+     "id": "v6",
+     "label": "information lookup"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    },
+    {
+     "id": "v8",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "user",
+   "v2": "source",
+   "v3": "model",
+   "v4": "knowledge",
+   "v5": "question",
+   "v6": "retrieve",
+   "v7": "feedback",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "medium-retrieval-07",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "end user"
+    },
+    {
+     "id": "v2",
+     "label": "document search"
+    },
+    {
+     "id": "v3",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v4",
+     "label": "response"
+    },
+    {
+     "id": "v5",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "supporting evidence"
+    },
+    {
+     "id": "v8",
+     "label": "query"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v1",
+     "target": "v8"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "user",
+   "v2": "retrieve",
+   "v3": "knowledge",
+   "v4": "answer",
+   "v5": "assistant",
+   "v6": "model",
+   "v7": "source",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "medium-retrieval-08",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "output"
+    },
+    {
+     "id": "v2",
+     "label": "information lookup"
+    },
+    {
+     "id": "v3",
+     "label": "person using the system"
+    },
+    {
+     "id": "v4",
+     "label": "human feedback"
+    },
+    {
+     "id": "v5",
+     "label": "document store"
+    },
+    {
+     "id": "v6",
+     "label": "supporting evidence"
+    },
+    {
+     "id": "v7",
+     "label": "language model"
+    },
+    {
+     "id": "v8",
+     "label": "intelligent assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v8"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "answer",
+   "v2": "retrieve",
+   "v3": "user",
+   "v4": "feedback",
+   "v5": "knowledge",
+   "v6": "source",
+   "v7": "model",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "medium-retrieval-09",
+  "family": "retrieval",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "LLM"
+    },
+    {
+     "id": "v1",
+     "label": "response"
+    },
+    {
+     "id": "v2",
+     "label": "information lookup"
+    },
+    {
+     "id": "v3",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v4",
+     "label": "citations"
+    },
+    {
+     "id": "v5",
+     "label": "user question"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "user"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "answer",
+   "v2": "retrieve",
+   "v3": "knowledge",
+   "v4": "source",
+   "v5": "question",
+   "v6": "assistant",
+   "v7": "user"
+  }
+ },
+ {
+  "id": "medium-generative-00",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "chatbot"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "training data"
+    },
+    {
+     "id": "v4",
+     "label": "language model"
+    },
+    {
+     "id": "v5",
+     "label": "prompt"
+    },
+    {
+     "id": "v6",
+     "label": "mistake"
+    },
+    {
+     "id": "v7",
+     "label": "response"
+    },
+    {
+     "id": "v8",
+     "label": "chat history"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "assistant",
+   "v2": "user",
+   "v3": "data",
+   "v4": "model",
+   "v5": "question",
+   "v6": "error",
+   "v7": "answer",
+   "v8": "memory"
+  }
+ },
+ {
+  "id": "medium-generative-01",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user rating"
+    },
+    {
+     "id": "v1",
+     "label": "user"
+    },
+    {
+     "id": "v2",
+     "label": "mistake"
+    },
+    {
+     "id": "v3",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v4",
+     "label": "query"
+    },
+    {
+     "id": "v5",
+     "label": "stored interactions"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "response"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "user",
+   "v2": "error",
+   "v3": "assistant",
+   "v4": "question",
+   "v5": "memory",
+   "v6": "model",
+   "v7": "answer"
+  }
+ },
+ {
+  "id": "medium-generative-02",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v1",
+     "label": "output"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "user rating"
+    },
+    {
+     "id": "v4",
+     "label": "error"
+    },
+    {
+     "id": "v5",
+     "label": "trained model"
+    },
+    {
+     "id": "v6",
+     "label": "prompt"
+    },
+    {
+     "id": "v7",
+     "label": "training data"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "answer",
+   "v2": "user",
+   "v3": "feedback",
+   "v4": "error",
+   "v5": "model",
+   "v6": "question",
+   "v7": "data"
+  }
+ },
+ {
+  "id": "medium-generative-03",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "training data"
+    },
+    {
+     "id": "v1",
+     "label": "user question"
+    },
+    {
+     "id": "v2",
+     "label": "AI system"
+    },
+    {
+     "id": "v3",
+     "label": "stored interactions"
+    },
+    {
+     "id": "v4",
+     "label": "error"
+    },
+    {
+     "id": "v5",
+     "label": "output"
+    },
+    {
+     "id": "v6",
+     "label": "neural model"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    },
+    {
+     "id": "v8",
+     "label": "user"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v5",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "data",
+   "v1": "question",
+   "v2": "assistant",
+   "v3": "memory",
+   "v4": "error",
+   "v5": "answer",
+   "v6": "model",
+   "v7": "feedback",
+   "v8": "user"
+  }
+ },
+ {
+  "id": "medium-generative-04",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "chat history"
+    },
+    {
+     "id": "v2",
+     "label": "training data"
+    },
+    {
+     "id": "v3",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v4",
+     "label": "end user"
+    },
+    {
+     "id": "v5",
+     "label": "generated answer"
+    },
+    {
+     "id": "v6",
+     "label": "neural model"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "memory",
+   "v2": "data",
+   "v3": "assistant",
+   "v4": "user",
+   "v5": "answer",
+   "v6": "model"
+  }
+ },
+ {
+  "id": "medium-generative-05",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "error"
+    },
+    {
+     "id": "v1",
+     "label": "language model"
+    },
+    {
+     "id": "v2",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v3",
+     "label": "training data"
+    },
+    {
+     "id": "v4",
+     "label": "feedback"
+    },
+    {
+     "id": "v5",
+     "label": "generated answer"
+    },
+    {
+     "id": "v6",
+     "label": "prompt"
+    },
+    {
+     "id": "v7",
+     "label": "human operator"
+    },
+    {
+     "id": "v8",
+     "label": "stored interactions"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "error",
+   "v1": "model",
+   "v2": "assistant",
+   "v3": "data",
+   "v4": "feedback",
+   "v5": "answer",
+   "v6": "question",
+   "v7": "user",
+   "v8": "memory"
+  }
+ },
+ {
+  "id": "medium-generative-06",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "chat history"
+    },
+    {
+     "id": "v1",
+     "label": "input instruction"
+    },
+    {
+     "id": "v2",
+     "label": "correction signal"
+    },
+    {
+     "id": "v3",
+     "label": "response"
+    },
+    {
+     "id": "v4",
+     "label": "error"
+    },
+    {
+     "id": "v5",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v6",
+     "label": "language model"
+    },
+    {
+     "id": "v7",
+     "label": "example data"
+    },
+    {
+     "id": "v8",
+     "label": "end user"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "memory",
+   "v1": "question",
+   "v2": "feedback",
+   "v3": "answer",
+   "v4": "error",
+   "v5": "assistant",
+   "v6": "model",
+   "v7": "data",
+   "v8": "user"
+  }
+ },
+ {
+  "id": "medium-generative-07",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "prompt"
+    },
+    {
+     "id": "v1",
+     "label": "output"
+    },
+    {
+     "id": "v2",
+     "label": "chat history"
+    },
+    {
+     "id": "v3",
+     "label": "learning dataset"
+    },
+    {
+     "id": "v4",
+     "label": "LLM"
+    },
+    {
+     "id": "v5",
+     "label": "AI system"
+    },
+    {
+     "id": "v6",
+     "label": "error"
+    },
+    {
+     "id": "v7",
+     "label": "supporting evidence"
+    },
+    {
+     "id": "v8",
+     "label": "feedback"
+    },
+    {
+     "id": "v9",
+     "label": "person using the system"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v9"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    },
+    {
+     "source": "v9",
+     "target": "v8"
+    },
+    {
+     "source": "v9",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "answer",
+   "v2": "memory",
+   "v3": "data",
+   "v4": "model",
+   "v5": "assistant",
+   "v6": "error",
+   "v7": "source",
+   "v8": "feedback",
+   "v9": "user"
+  }
+ },
+ {
+  "id": "medium-generative-08",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "output"
+    },
+    {
+     "id": "v1",
+     "label": "stored interactions"
+    },
+    {
+     "id": "v2",
+     "label": "training data"
+    },
+    {
+     "id": "v3",
+     "label": "user question"
+    },
+    {
+     "id": "v4",
+     "label": "user"
+    },
+    {
+     "id": "v5",
+     "label": "mistake"
+    },
+    {
+     "id": "v6",
+     "label": "feedback"
+    },
+    {
+     "id": "v7",
+     "label": "language model"
+    },
+    {
+     "id": "v8",
+     "label": "AI system"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "memory",
+   "v2": "data",
+   "v3": "question",
+   "v4": "user",
+   "v5": "error",
+   "v6": "feedback",
+   "v7": "model",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "medium-generative-09",
+  "family": "generative",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "stored interactions"
+    },
+    {
+     "id": "v1",
+     "label": "failure"
+    },
+    {
+     "id": "v2",
+     "label": "human feedback"
+    },
+    {
+     "id": "v3",
+     "label": "training data"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "trained model"
+    },
+    {
+     "id": "v6",
+     "label": "prompt"
+    },
+    {
+     "id": "v7",
+     "label": "response"
+    },
+    {
+     "id": "v8",
+     "label": "end user"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "memory",
+   "v1": "error",
+   "v2": "feedback",
+   "v3": "data",
+   "v4": "assistant",
+   "v5": "model",
+   "v6": "question",
+   "v7": "answer",
+   "v8": "user"
+  }
+ },
+ {
+  "id": "medium-human_control-00",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v1",
+     "label": "final choice"
+    },
+    {
+     "id": "v2",
+     "label": "output"
+    },
+    {
+     "id": "v3",
+     "label": "correction signal"
+    },
+    {
+     "id": "v4",
+     "label": "end user"
+    },
+    {
+     "id": "v5",
+     "label": "human review"
+    },
+    {
+     "id": "v6",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "decision",
+   "v2": "answer",
+   "v3": "feedback",
+   "v4": "user",
+   "v5": "review",
+   "v6": "question"
+  }
+ },
+ {
+  "id": "medium-human_control-01",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "output"
+    },
+    {
+     "id": "v1",
+     "label": "decision"
+    },
+    {
+     "id": "v2",
+     "label": "human review"
+    },
+    {
+     "id": "v3",
+     "label": "safety rules"
+    },
+    {
+     "id": "v4",
+     "label": "AI system"
+    },
+    {
+     "id": "v5",
+     "label": "correction signal"
+    },
+    {
+     "id": "v6",
+     "label": "person using the system"
+    },
+    {
+     "id": "v7",
+     "label": "prompt"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "decision",
+   "v2": "review",
+   "v3": "rule",
+   "v4": "assistant",
+   "v5": "feedback",
+   "v6": "user",
+   "v7": "question"
+  }
+ },
+ {
+  "id": "medium-human_control-02",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human operator"
+    },
+    {
+     "id": "v1",
+     "label": "manual verification"
+    },
+    {
+     "id": "v2",
+     "label": "final choice"
+    },
+    {
+     "id": "v3",
+     "label": "constraints"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "reply"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "feedback"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "review",
+   "v2": "decision",
+   "v3": "rule",
+   "v4": "question",
+   "v5": "answer",
+   "v6": "assistant",
+   "v7": "feedback"
+  }
+ },
+ {
+  "id": "medium-human_control-03",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "input instruction"
+    },
+    {
+     "id": "v1",
+     "label": "manual verification"
+    },
+    {
+     "id": "v2",
+     "label": "reply"
+    },
+    {
+     "id": "v3",
+     "label": "decision"
+    },
+    {
+     "id": "v4",
+     "label": "chatbot"
+    },
+    {
+     "id": "v5",
+     "label": "feedback"
+    },
+    {
+     "id": "v6",
+     "label": "person using the system"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "review",
+   "v2": "answer",
+   "v3": "decision",
+   "v4": "assistant",
+   "v5": "feedback",
+   "v6": "user"
+  }
+ },
+ {
+  "id": "medium-human_control-04",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "query"
+    },
+    {
+     "id": "v1",
+     "label": "human review"
+    },
+    {
+     "id": "v2",
+     "label": "response"
+    },
+    {
+     "id": "v3",
+     "label": "constraints"
+    },
+    {
+     "id": "v4",
+     "label": "user"
+    },
+    {
+     "id": "v5",
+     "label": "human feedback"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "final choice"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "review",
+   "v2": "answer",
+   "v3": "rule",
+   "v4": "user",
+   "v5": "feedback",
+   "v6": "assistant",
+   "v7": "decision"
+  }
+ },
+ {
+  "id": "medium-human_control-05",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "feedback"
+    },
+    {
+     "id": "v1",
+     "label": "response"
+    },
+    {
+     "id": "v2",
+     "label": "judgment"
+    },
+    {
+     "id": "v3",
+     "label": "human oversight"
+    },
+    {
+     "id": "v4",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v5",
+     "label": "input instruction"
+    },
+    {
+     "id": "v6",
+     "label": "guardrails"
+    },
+    {
+     "id": "v7",
+     "label": "user"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "answer",
+   "v2": "decision",
+   "v3": "review",
+   "v4": "assistant",
+   "v5": "question",
+   "v6": "rule",
+   "v7": "user"
+  }
+ },
+ {
+  "id": "medium-human_control-06",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "manual verification"
+    },
+    {
+     "id": "v1",
+     "label": "chatbot"
+    },
+    {
+     "id": "v2",
+     "label": "safety rules"
+    },
+    {
+     "id": "v3",
+     "label": "prompt"
+    },
+    {
+     "id": "v4",
+     "label": "user"
+    },
+    {
+     "id": "v5",
+     "label": "action selection"
+    },
+    {
+     "id": "v6",
+     "label": "human feedback"
+    },
+    {
+     "id": "v7",
+     "label": "reply"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "review",
+   "v1": "assistant",
+   "v2": "rule",
+   "v3": "question",
+   "v4": "user",
+   "v5": "decision",
+   "v6": "feedback",
+   "v7": "answer"
+  }
+ },
+ {
+  "id": "medium-human_control-07",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user"
+    },
+    {
+     "id": "v1",
+     "label": "prompt"
+    },
+    {
+     "id": "v2",
+     "label": "feedback"
+    },
+    {
+     "id": "v3",
+     "label": "generated answer"
+    },
+    {
+     "id": "v4",
+     "label": "policy checks"
+    },
+    {
+     "id": "v5",
+     "label": "judgment"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "human oversight"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "question",
+   "v2": "feedback",
+   "v3": "answer",
+   "v4": "rule",
+   "v5": "decision",
+   "v6": "assistant",
+   "v7": "review"
+  }
+ },
+ {
+  "id": "medium-human_control-08",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "safety rules"
+    },
+    {
+     "id": "v1",
+     "label": "human feedback"
+    },
+    {
+     "id": "v2",
+     "label": "decision"
+    },
+    {
+     "id": "v3",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v4",
+     "label": "human review"
+    },
+    {
+     "id": "v5",
+     "label": "human operator"
+    },
+    {
+     "id": "v6",
+     "label": "output"
+    },
+    {
+     "id": "v7",
+     "label": "input instruction"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "rule",
+   "v1": "feedback",
+   "v2": "decision",
+   "v3": "assistant",
+   "v4": "review",
+   "v5": "user",
+   "v6": "answer",
+   "v7": "question"
+  }
+ },
+ {
+  "id": "medium-human_control-09",
+  "family": "human_control",
+  "noise": "medium",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v1",
+     "label": "safety rules"
+    },
+    {
+     "id": "v2",
+     "label": "human review"
+    },
+    {
+     "id": "v3",
+     "label": "person using the system"
+    },
+    {
+     "id": "v4",
+     "label": "prompt"
+    },
+    {
+     "id": "v5",
+     "label": "user rating"
+    },
+    {
+     "id": "v6",
+     "label": "final choice"
+    },
+    {
+     "id": "v7",
+     "label": "response"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "rule",
+   "v2": "review",
+   "v3": "user",
+   "v4": "question",
+   "v5": "feedback",
+   "v6": "decision",
+   "v7": "answer"
+  }
+ },
+ {
+  "id": "high-retrieval-00",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "chatbot"
+    },
+    {
+     "id": "v1",
+     "label": "LLM"
+    },
+    {
+     "id": "v2",
+     "label": "human operator"
+    },
+    {
+     "id": "v3",
+     "label": "generated answer"
+    },
+    {
+     "id": "v4",
+     "label": "supporting evidence"
+    },
+    {
+     "id": "v5",
+     "label": "document search"
+    },
+    {
+     "id": "v6",
+     "label": "correction signal"
+    },
+    {
+     "id": "v7",
+     "label": "knowledge base"
+    },
+    {
+     "id": "v8",
+     "label": "query"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "model",
+   "v2": "user",
+   "v3": "answer",
+   "v4": "source",
+   "v5": "retrieve",
+   "v6": "feedback",
+   "v7": "knowledge",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "high-retrieval-01",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "indexed documents"
+    },
+    {
+     "id": "v1",
+     "label": "document links"
+    },
+    {
+     "id": "v2",
+     "label": "prompt"
+    },
+    {
+     "id": "v3",
+     "label": "person using the system"
+    },
+    {
+     "id": "v4",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v5",
+     "label": "generated answer"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "knowledge",
+   "v1": "source",
+   "v2": "question",
+   "v3": "user",
+   "v4": "assistant",
+   "v5": "answer"
+  }
+ },
+ {
+  "id": "high-retrieval-02",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "search relevant sources"
+    },
+    {
+     "id": "v1",
+     "label": "document links"
+    },
+    {
+     "id": "v2",
+     "label": "chatbot"
+    },
+    {
+     "id": "v3",
+     "label": "end user"
+    },
+    {
+     "id": "v4",
+     "label": "generated answer"
+    },
+    {
+     "id": "v5",
+     "label": "query"
+    },
+    {
+     "id": "v6",
+     "label": "neural model"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "retrieve",
+   "v1": "source",
+   "v2": "assistant",
+   "v3": "user",
+   "v4": "answer",
+   "v5": "question",
+   "v6": "model"
+  }
+ },
+ {
+  "id": "high-retrieval-03",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "indexed documents"
+    },
+    {
+     "id": "v1",
+     "label": "person using the system"
+    },
+    {
+     "id": "v2",
+     "label": "input instruction"
+    },
+    {
+     "id": "v3",
+     "label": "information lookup"
+    },
+    {
+     "id": "v4",
+     "label": "document links"
+    },
+    {
+     "id": "v5",
+     "label": "correction signal"
+    },
+    {
+     "id": "v6",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v7",
+     "label": "reply"
+    },
+    {
+     "id": "v8",
+     "label": "trained model"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v8",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "knowledge",
+   "v1": "user",
+   "v2": "question",
+   "v3": "retrieve",
+   "v4": "source",
+   "v5": "feedback",
+   "v6": "assistant",
+   "v7": "answer",
+   "v8": "model"
+  }
+ },
+ {
+  "id": "high-retrieval-04",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "trained model"
+    },
+    {
+     "id": "v1",
+     "label": "source references"
+    },
+    {
+     "id": "v2",
+     "label": "query"
+    },
+    {
+     "id": "v3",
+     "label": "reference collection"
+    },
+    {
+     "id": "v4",
+     "label": "person using the system"
+    },
+    {
+     "id": "v5",
+     "label": "human feedback"
+    },
+    {
+     "id": "v6",
+     "label": "reply"
+    },
+    {
+     "id": "v7",
+     "label": "chatbot"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "source",
+   "v2": "question",
+   "v3": "knowledge",
+   "v4": "user",
+   "v5": "feedback",
+   "v6": "answer",
+   "v7": "assistant"
+  }
+ },
+ {
+  "id": "high-retrieval-05",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "neural model"
+    },
+    {
+     "id": "v1",
+     "label": "output"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "user question"
+    },
+    {
+     "id": "v4",
+     "label": "information lookup"
+    },
+    {
+     "id": "v5",
+     "label": "document links"
+    },
+    {
+     "id": "v6",
+     "label": "reference collection"
+    },
+    {
+     "id": "v7",
+     "label": "human feedback"
+    },
+    {
+     "id": "v8",
+     "label": "intelligent assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "model",
+   "v1": "answer",
+   "v2": "user",
+   "v3": "question",
+   "v4": "retrieve",
+   "v5": "source",
+   "v6": "knowledge",
+   "v7": "feedback",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "high-retrieval-06",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human operator"
+    },
+    {
+     "id": "v1",
+     "label": "source references"
+    },
+    {
+     "id": "v2",
+     "label": "neural model"
+    },
+    {
+     "id": "v3",
+     "label": "document search"
+    },
+    {
+     "id": "v4",
+     "label": "AI system"
+    },
+    {
+     "id": "v5",
+     "label": "indexed documents"
+    },
+    {
+     "id": "v6",
+     "label": "query"
+    },
+    {
+     "id": "v7",
+     "label": "reply"
+    },
+    {
+     "id": "v8",
+     "label": "user rating"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "source",
+   "v2": "model",
+   "v3": "retrieve",
+   "v4": "assistant",
+   "v5": "knowledge",
+   "v6": "question",
+   "v7": "answer",
+   "v8": "feedback"
+  }
+ },
+ {
+  "id": "high-retrieval-07",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "reply"
+    },
+    {
+     "id": "v1",
+     "label": "correction signal"
+    },
+    {
+     "id": "v2",
+     "label": "document store"
+    },
+    {
+     "id": "v3",
+     "label": "AI system"
+    },
+    {
+     "id": "v4",
+     "label": "person using the system"
+    },
+    {
+     "id": "v5",
+     "label": "LLM"
+    },
+    {
+     "id": "v6",
+     "label": "query"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "feedback",
+   "v2": "knowledge",
+   "v3": "assistant",
+   "v4": "user",
+   "v5": "model",
+   "v6": "question"
+  }
+ },
+ {
+  "id": "high-retrieval-08",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "response"
+    },
+    {
+     "id": "v1",
+     "label": "human feedback"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "information lookup"
+    },
+    {
+     "id": "v4",
+     "label": "document links"
+    },
+    {
+     "id": "v5",
+     "label": "chatbot"
+    },
+    {
+     "id": "v6",
+     "label": "query"
+    },
+    {
+     "id": "v7",
+     "label": "LLM"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "answer",
+   "v1": "feedback",
+   "v2": "user",
+   "v3": "retrieve",
+   "v4": "source",
+   "v5": "assistant",
+   "v6": "question",
+   "v7": "model"
+  }
+ },
+ {
+  "id": "high-retrieval-09",
+  "family": "retrieval",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "chatbot"
+    },
+    {
+     "id": "v1",
+     "label": "document store"
+    },
+    {
+     "id": "v2",
+     "label": "neural model"
+    },
+    {
+     "id": "v3",
+     "label": "output"
+    },
+    {
+     "id": "v4",
+     "label": "end user"
+    },
+    {
+     "id": "v5",
+     "label": "user question"
+    },
+    {
+     "id": "v6",
+     "label": "document links"
+    },
+    {
+     "id": "v7",
+     "label": "correction signal"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "knowledge",
+   "v2": "model",
+   "v3": "answer",
+   "v4": "user",
+   "v5": "question",
+   "v6": "source",
+   "v7": "feedback"
+  }
+ },
+ {
+  "id": "high-generative-00",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "learning dataset"
+    },
+    {
+     "id": "v1",
+     "label": "neural model"
+    },
+    {
+     "id": "v2",
+     "label": "failure"
+    },
+    {
+     "id": "v3",
+     "label": "previous context"
+    },
+    {
+     "id": "v4",
+     "label": "user rating"
+    },
+    {
+     "id": "v5",
+     "label": "output"
+    },
+    {
+     "id": "v6",
+     "label": "AI system"
+    },
+    {
+     "id": "v7",
+     "label": "person using the system"
+    },
+    {
+     "id": "v8",
+     "label": "query"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v8",
+     "target": "v6"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "data",
+   "v1": "model",
+   "v2": "error",
+   "v3": "memory",
+   "v4": "feedback",
+   "v5": "answer",
+   "v6": "assistant",
+   "v7": "user",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "high-generative-01",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user rating"
+    },
+    {
+     "id": "v1",
+     "label": "stored interactions"
+    },
+    {
+     "id": "v2",
+     "label": "input instruction"
+    },
+    {
+     "id": "v3",
+     "label": "end user"
+    },
+    {
+     "id": "v4",
+     "label": "response"
+    },
+    {
+     "id": "v5",
+     "label": "chatbot"
+    },
+    {
+     "id": "v6",
+     "label": "trained model"
+    },
+    {
+     "id": "v7",
+     "label": "error"
+    },
+    {
+     "id": "v8",
+     "label": "training data"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v6",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "memory",
+   "v2": "question",
+   "v3": "user",
+   "v4": "answer",
+   "v5": "assistant",
+   "v6": "model",
+   "v7": "error",
+   "v8": "data"
+  }
+ },
+ {
+  "id": "high-generative-02",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "failure"
+    },
+    {
+     "id": "v1",
+     "label": "chatbot"
+    },
+    {
+     "id": "v2",
+     "label": "trained model"
+    },
+    {
+     "id": "v3",
+     "label": "previous context"
+    },
+    {
+     "id": "v4",
+     "label": "output"
+    },
+    {
+     "id": "v5",
+     "label": "human feedback"
+    },
+    {
+     "id": "v6",
+     "label": "example data"
+    },
+    {
+     "id": "v7",
+     "label": "human operator"
+    },
+    {
+     "id": "v8",
+     "label": "input instruction"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "error",
+   "v1": "assistant",
+   "v2": "model",
+   "v3": "memory",
+   "v4": "answer",
+   "v5": "feedback",
+   "v6": "data",
+   "v7": "user",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "high-generative-03",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user rating"
+    },
+    {
+     "id": "v1",
+     "label": "user question"
+    },
+    {
+     "id": "v2",
+     "label": "neural model"
+    },
+    {
+     "id": "v3",
+     "label": "AI system"
+    },
+    {
+     "id": "v4",
+     "label": "end user"
+    },
+    {
+     "id": "v5",
+     "label": "chat history"
+    },
+    {
+     "id": "v6",
+     "label": "error"
+    },
+    {
+     "id": "v7",
+     "label": "generated answer"
+    },
+    {
+     "id": "v8",
+     "label": "learning dataset"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "question",
+   "v2": "model",
+   "v3": "assistant",
+   "v4": "user",
+   "v5": "memory",
+   "v6": "error",
+   "v7": "answer",
+   "v8": "data"
+  }
+ },
+ {
+  "id": "high-generative-04",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human operator"
+    },
+    {
+     "id": "v1",
+     "label": "user rating"
+    },
+    {
+     "id": "v2",
+     "label": "example data"
+    },
+    {
+     "id": "v3",
+     "label": "stored interactions"
+    },
+    {
+     "id": "v4",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v5",
+     "label": "LLM"
+    },
+    {
+     "id": "v6",
+     "label": "reply"
+    },
+    {
+     "id": "v7",
+     "label": "error"
+    },
+    {
+     "id": "v8",
+     "label": "input instruction"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v1"
+    },
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v0"
+    },
+    {
+     "source": "v8",
+     "target": "v4"
+    },
+    {
+     "source": "v8",
+     "target": "v5"
+    },
+    {
+     "source": "v8",
+     "target": "v7"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "feedback",
+   "v2": "data",
+   "v3": "memory",
+   "v4": "assistant",
+   "v5": "model",
+   "v6": "answer",
+   "v7": "error",
+   "v8": "question"
+  }
+ },
+ {
+  "id": "high-generative-05",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user"
+    },
+    {
+     "id": "v1",
+     "label": "error"
+    },
+    {
+     "id": "v2",
+     "label": "trained model"
+    },
+    {
+     "id": "v3",
+     "label": "example data"
+    },
+    {
+     "id": "v4",
+     "label": "previous context"
+    },
+    {
+     "id": "v5",
+     "label": "user question"
+    },
+    {
+     "id": "v6",
+     "label": "correction signal"
+    },
+    {
+     "id": "v7",
+     "label": "output"
+    },
+    {
+     "id": "v8",
+     "label": "chatbot"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v2",
+     "target": "v7"
+    },
+    {
+     "source": "v2",
+     "target": "v8"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    },
+    {
+     "source": "v8",
+     "target": "v7"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "error",
+   "v2": "model",
+   "v3": "data",
+   "v4": "memory",
+   "v5": "question",
+   "v6": "feedback",
+   "v7": "answer",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "high-generative-06",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human feedback"
+    },
+    {
+     "id": "v1",
+     "label": "LLM"
+    },
+    {
+     "id": "v2",
+     "label": "training corpus"
+    },
+    {
+     "id": "v3",
+     "label": "human operator"
+    },
+    {
+     "id": "v4",
+     "label": "user question"
+    },
+    {
+     "id": "v5",
+     "label": "generated answer"
+    },
+    {
+     "id": "v6",
+     "label": "AI system"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "model",
+   "v2": "data",
+   "v3": "user",
+   "v4": "question",
+   "v5": "answer",
+   "v6": "assistant"
+  }
+ },
+ {
+  "id": "high-generative-07",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "example data"
+    },
+    {
+     "id": "v1",
+     "label": "neural model"
+    },
+    {
+     "id": "v2",
+     "label": "chat history"
+    },
+    {
+     "id": "v3",
+     "label": "incorrect result"
+    },
+    {
+     "id": "v4",
+     "label": "reply"
+    },
+    {
+     "id": "v5",
+     "label": "user"
+    },
+    {
+     "id": "v6",
+     "label": "AI assistant"
+    },
+    {
+     "id": "v7",
+     "label": "query"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "data",
+   "v1": "model",
+   "v2": "memory",
+   "v3": "error",
+   "v4": "answer",
+   "v5": "user",
+   "v6": "assistant",
+   "v7": "question"
+  }
+ },
+ {
+  "id": "high-generative-08",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "previous context"
+    },
+    {
+     "id": "v1",
+     "label": "failure"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "user question"
+    },
+    {
+     "id": "v4",
+     "label": "learning dataset"
+    },
+    {
+     "id": "v5",
+     "label": "feedback"
+    },
+    {
+     "id": "v6",
+     "label": "AI system"
+    },
+    {
+     "id": "v7",
+     "label": "generated answer"
+    },
+    {
+     "id": "v8",
+     "label": "language model"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v2",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v7",
+     "target": "v1"
+    },
+    {
+     "source": "v7",
+     "target": "v2"
+    },
+    {
+     "source": "v8",
+     "target": "v6"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "memory",
+   "v1": "error",
+   "v2": "user",
+   "v3": "question",
+   "v4": "data",
+   "v5": "feedback",
+   "v6": "assistant",
+   "v7": "answer",
+   "v8": "model"
+  }
+ },
+ {
+  "id": "high-generative-09",
+  "family": "generative",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "previous context"
+    },
+    {
+     "id": "v1",
+     "label": "learning dataset"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "output"
+    },
+    {
+     "id": "v4",
+     "label": "user rating"
+    },
+    {
+     "id": "v5",
+     "label": "LLM"
+    },
+    {
+     "id": "v6",
+     "label": "input instruction"
+    },
+    {
+     "id": "v7",
+     "label": "chatbot"
+    },
+    {
+     "id": "v8",
+     "label": "mistake"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v0",
+     "target": "v8"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "memory",
+   "v1": "data",
+   "v2": "user",
+   "v3": "answer",
+   "v4": "feedback",
+   "v5": "model",
+   "v6": "question",
+   "v7": "assistant",
+   "v8": "error"
+  }
+ },
+ {
+  "id": "high-human_control-00",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "safety rules"
+    },
+    {
+     "id": "v1",
+     "label": "person using the system"
+    },
+    {
+     "id": "v2",
+     "label": "input instruction"
+    },
+    {
+     "id": "v3",
+     "label": "generated answer"
+    },
+    {
+     "id": "v4",
+     "label": "action selection"
+    },
+    {
+     "id": "v5",
+     "label": "human feedback"
+    },
+    {
+     "id": "v6",
+     "label": "intelligent assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "rule",
+   "v1": "user",
+   "v2": "question",
+   "v3": "answer",
+   "v4": "decision",
+   "v5": "feedback",
+   "v6": "assistant"
+  }
+ },
+ {
+  "id": "high-human_control-01",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "policy checks"
+    },
+    {
+     "id": "v1",
+     "label": "correction signal"
+    },
+    {
+     "id": "v2",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v3",
+     "label": "human operator"
+    },
+    {
+     "id": "v4",
+     "label": "output"
+    },
+    {
+     "id": "v5",
+     "label": "query"
+    },
+    {
+     "id": "v6",
+     "label": "human oversight"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v3"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v5"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "rule",
+   "v1": "feedback",
+   "v2": "assistant",
+   "v3": "user",
+   "v4": "answer",
+   "v5": "question",
+   "v6": "review"
+  }
+ },
+ {
+  "id": "high-human_control-02",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human oversight"
+    },
+    {
+     "id": "v1",
+     "label": "constraints"
+    },
+    {
+     "id": "v2",
+     "label": "reply"
+    },
+    {
+     "id": "v3",
+     "label": "intelligent assistant"
+    },
+    {
+     "id": "v4",
+     "label": "judgment"
+    },
+    {
+     "id": "v5",
+     "label": "user"
+    },
+    {
+     "id": "v6",
+     "label": "query"
+    },
+    {
+     "id": "v7",
+     "label": "user rating"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v3"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "review",
+   "v1": "rule",
+   "v2": "answer",
+   "v3": "assistant",
+   "v4": "decision",
+   "v5": "user",
+   "v6": "question",
+   "v7": "feedback"
+  }
+ },
+ {
+  "id": "high-human_control-03",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "AI system"
+    },
+    {
+     "id": "v1",
+     "label": "person checks answer"
+    },
+    {
+     "id": "v2",
+     "label": "query"
+    },
+    {
+     "id": "v3",
+     "label": "human feedback"
+    },
+    {
+     "id": "v4",
+     "label": "person using the system"
+    },
+    {
+     "id": "v5",
+     "label": "reply"
+    },
+    {
+     "id": "v6",
+     "label": "judgment"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v5"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v3",
+     "target": "v6"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v1"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "assistant",
+   "v1": "review",
+   "v2": "question",
+   "v3": "feedback",
+   "v4": "user",
+   "v5": "answer",
+   "v6": "decision"
+  }
+ },
+ {
+  "id": "high-human_control-04",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human feedback"
+    },
+    {
+     "id": "v1",
+     "label": "policy checks"
+    },
+    {
+     "id": "v2",
+     "label": "end user"
+    },
+    {
+     "id": "v3",
+     "label": "AI system"
+    },
+    {
+     "id": "v4",
+     "label": "query"
+    },
+    {
+     "id": "v5",
+     "label": "reply"
+    },
+    {
+     "id": "v6",
+     "label": "manual verification"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v1"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v4"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "rule",
+   "v2": "user",
+   "v3": "assistant",
+   "v4": "question",
+   "v5": "answer",
+   "v6": "review"
+  }
+ },
+ {
+  "id": "high-human_control-05",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "user rating"
+    },
+    {
+     "id": "v1",
+     "label": "chatbot"
+    },
+    {
+     "id": "v2",
+     "label": "input instruction"
+    },
+    {
+     "id": "v3",
+     "label": "decision"
+    },
+    {
+     "id": "v4",
+     "label": "human operator"
+    },
+    {
+     "id": "v5",
+     "label": "response"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v3"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "feedback",
+   "v1": "assistant",
+   "v2": "question",
+   "v3": "decision",
+   "v4": "user",
+   "v5": "answer"
+  }
+ },
+ {
+  "id": "high-human_control-06",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "input instruction"
+    },
+    {
+     "id": "v1",
+     "label": "human feedback"
+    },
+    {
+     "id": "v2",
+     "label": "person using the system"
+    },
+    {
+     "id": "v3",
+     "label": "constraints"
+    },
+    {
+     "id": "v4",
+     "label": "final choice"
+    },
+    {
+     "id": "v5",
+     "label": "generated answer"
+    },
+    {
+     "id": "v6",
+     "label": "AI system"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v2",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v2"
+    },
+    {
+     "source": "v5",
+     "target": "v4"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "question",
+   "v1": "feedback",
+   "v2": "user",
+   "v3": "rule",
+   "v4": "decision",
+   "v5": "answer",
+   "v6": "assistant"
+  }
+ },
+ {
+  "id": "high-human_control-07",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "human operator"
+    },
+    {
+     "id": "v1",
+     "label": "output"
+    },
+    {
+     "id": "v2",
+     "label": "safety rules"
+    },
+    {
+     "id": "v3",
+     "label": "human feedback"
+    },
+    {
+     "id": "v4",
+     "label": "user question"
+    },
+    {
+     "id": "v5",
+     "label": "final choice"
+    },
+    {
+     "id": "v6",
+     "label": "human oversight"
+    },
+    {
+     "id": "v7",
+     "label": "document links"
+    },
+    {
+     "id": "v8",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v4"
+    },
+    {
+     "source": "v0",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v6"
+    },
+    {
+     "source": "v1",
+     "target": "v0"
+    },
+    {
+     "source": "v2",
+     "target": "v6"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v8"
+    },
+    {
+     "source": "v4",
+     "target": "v2"
+    },
+    {
+     "source": "v6",
+     "target": "v8"
+    },
+    {
+     "source": "v6",
+     "target": "v5"
+    },
+    {
+     "source": "v7",
+     "target": "v8"
+    },
+    {
+     "source": "v8",
+     "target": "v1"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "user",
+   "v1": "answer",
+   "v2": "rule",
+   "v3": "feedback",
+   "v4": "question",
+   "v5": "decision",
+   "v6": "review",
+   "v7": "source",
+   "v8": "assistant"
+  }
+ },
+ {
+  "id": "high-human_control-08",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "safety rules"
+    },
+    {
+     "id": "v1",
+     "label": "person using the system"
+    },
+    {
+     "id": "v2",
+     "label": "judgment"
+    },
+    {
+     "id": "v3",
+     "label": "manual verification"
+    },
+    {
+     "id": "v4",
+     "label": "user question"
+    },
+    {
+     "id": "v5",
+     "label": "correction signal"
+    },
+    {
+     "id": "v6",
+     "label": "generated answer"
+    },
+    {
+     "id": "v7",
+     "label": "AI assistant"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v4"
+    },
+    {
+     "source": "v2",
+     "target": "v1"
+    },
+    {
+     "source": "v3",
+     "target": "v7"
+    },
+    {
+     "source": "v3",
+     "target": "v2"
+    },
+    {
+     "source": "v4",
+     "target": "v7"
+    },
+    {
+     "source": "v4",
+     "target": "v5"
+    },
+    {
+     "source": "v5",
+     "target": "v7"
+    },
+    {
+     "source": "v6",
+     "target": "v3"
+    },
+    {
+     "source": "v7",
+     "target": "v6"
+    },
+    {
+     "source": "v7",
+     "target": "v0"
+    },
+    {
+     "source": "v7",
+     "target": "v5"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "rule",
+   "v1": "user",
+   "v2": "decision",
+   "v3": "review",
+   "v4": "question",
+   "v5": "feedback",
+   "v6": "answer",
+   "v7": "assistant"
+  }
+ },
+ {
+  "id": "high-human_control-09",
+  "family": "human_control",
+  "noise": "high",
+  "graph": {
+   "nodes": [
+    {
+     "id": "v0",
+     "label": "manual verification"
+    },
+    {
+     "id": "v1",
+     "label": "prompt"
+    },
+    {
+     "id": "v2",
+     "label": "chatbot"
+    },
+    {
+     "id": "v3",
+     "label": "constraints"
+    },
+    {
+     "id": "v4",
+     "label": "output"
+    },
+    {
+     "id": "v5",
+     "label": "human operator"
+    },
+    {
+     "id": "v6",
+     "label": "user rating"
+    }
+   ],
+   "edges": [
+    {
+     "source": "v0",
+     "target": "v2"
+    },
+    {
+     "source": "v0",
+     "target": "v3"
+    },
+    {
+     "source": "v1",
+     "target": "v2"
+    },
+    {
+     "source": "v1",
+     "target": "v5"
+    },
+    {
+     "source": "v2",
+     "target": "v4"
+    },
+    {
+     "source": "v3",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v6"
+    },
+    {
+     "source": "v5",
+     "target": "v0"
+    },
+    {
+     "source": "v5",
+     "target": "v3"
+    },
+    {
+     "source": "v6",
+     "target": "v2"
+    }
+   ]
+  },
+  "evaluation_truth": {
+   "v0": "review",
+   "v1": "question",
+   "v2": "assistant",
+   "v3": "rule",
+   "v4": "answer",
+   "v5": "user",
+   "v6": "feedback"
+  }
+ }
+]
