@@ -1,6 +1,7 @@
 """MindGraph Streamlit research explorer. Launch: streamlit run app.py."""
 from __future__ import annotations
 import json
+from importlib.util import find_spec
 from pathlib import Path
 import pandas as pd
 import numpy as np
@@ -36,7 +37,11 @@ tab1,tab2,tab3,tab4=st.tabs(["Pair comparison","Experiment results","Dataset exp
 with st.sidebar:
     st.header("Comparison controls")
     seed=st.number_input("Synthetic seed",value=42,min_value=0,max_value=999999,step=1)
-    method=st.selectbox("Label alignment",["tfidf","exact","sbert"],format_func=lambda x:{"tfidf":"Character TF-IDF","exact":"Exact normalized labels","sbert":"Sentence-BERT (optional)"}[x])
+    has_sbert = find_spec("sentence_transformers") is not None
+    available_methods = ["tfidf","exact"] + (["sbert"] if has_sbert else [])
+    method=st.selectbox("Label alignment",available_methods,format_func=lambda x:{"tfidf":"Character TF-IDF","exact":"Exact normalized labels","sbert":"Sentence-BERT (optional)"}[x])
+    if not has_sbert:
+        st.caption("Live Sentence-BERT requires the optional local dependencies. Its precomputed benchmark results are still available in Experiment results.")
     threshold=st.slider("Match threshold",0.0,0.99,DEFAULT_THRESHOLD[method],0.01)
     st.caption("One-to-one Hungarian assignment with unmatched nodes allowed. Higher threshold reduces weak matches.")
 samples=samples_for(int(seed))

@@ -38,6 +38,8 @@ streamlit run app.py
 
 The dashboard uses committed CSV results for its benchmark tab; comparison inputs can be changed independently. Select the **Pair comparison** tab for synthetic demos or paste your own small JSON graph with nodes and directed edges. Do not enter sensitive personal information.
 
+**One-minute example (seed 42):** select `low-retrieval-00` and `low-retrieval-06` in Pair comparison. Exact normalized matching at threshold 0.99 finds 8 correspondences and an edge Jaccard of 0.643. Character TF-IDF at 0.30 aligns 9 correspondences (including “user” and “end user”) and gives 0.917. This is one illustrative synthetic pair, not a claim of generalization. The base installation runs both live matching methods; all three methods, including Sentence-BERT, remain available in the precomputed benchmark tab.
+
 ### Optional semantic matching
 
 ```bash
