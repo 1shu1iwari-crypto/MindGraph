@@ -2,6 +2,10 @@
 
 **Semantic alignment and comparison of AI mental models**
 
+[![Open live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://mindgraph-ashutosh.streamlit.app/)
+
+**[Open MindGraph in your browser](https://mindgraph-ashutosh.streamlit.app/)** — free public interactive demo, no cloning or installation required. If the app has gone to sleep, use the wake button. Live exact-label and TF-IDF comparisons and precomputed Sentence-BERT results are available online.
+
 MindGraph is an independent educational research prototype for comparing differently worded, directed diagrams of AI systems. It treats each diagram as a labelled graph, uses one-to-one matching to align concepts, and measures similarity before clustering related mental-model archetypes. The interactive explorer is built with Streamlit and Plotly.
 
 > **Research integrity:** Every benchmark diagram is synthetic and generated from hand-authored archetypes. No real participants were recruited or studied. This is an AI-assisted implementation intended for learning, reproduction and extension; it is not an official Fields Institute or HIVE Lab project, nor a published paper.
